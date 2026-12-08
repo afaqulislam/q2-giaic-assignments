@@ -172,7 +172,7 @@ export function Navbar() {
                 hello@afaqstudio.com
               </a>
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/in/afaqulislam"
                 target="_blank"
                 rel="noreferrer"
                 className="transition-colors hover:text-forest"

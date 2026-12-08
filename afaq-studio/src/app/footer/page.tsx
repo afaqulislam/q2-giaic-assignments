@@ -33,9 +33,9 @@ const pages = [
 ];
 
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com" },
-  { label: "GitHub", href: "https://github.com" },
-  { label: "Dribbble", href: "https://dribbble.com" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/afaqulislam" },
+  { label: "GitHub", href: "https://github.com/afaqulislam" },
+  { label: "Dribbble", href: "https://dribbble.com/afaqulislam" },
 ];
 
 export default function FooterPage() {

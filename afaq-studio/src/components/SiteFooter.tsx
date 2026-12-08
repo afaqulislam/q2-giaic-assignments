@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { ArrowUpRight, Spark } from "@/components/Icons";
+import { CopyrightYear } from "@/components/CopyrightYear";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 const socials = [
-  { label: "LinkedIn", href: "https://www.linkedin.com" },
-  { label: "GitHub", href: "https://github.com" },
-  { label: "Dribbble", href: "https://dribbble.com" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/afaqulislam" },
+  { label: "GitHub", href: "https://github.com/afaqulislam" },
+  { label: "Dribbble", href: "https://dribbble.com/afaqulislam" },
 ];
 
 export function SiteFooter() {
@@ -149,7 +150,9 @@ export function SiteFooter() {
         </div>
 
         <div className="flex flex-col gap-4 border-t border-paper/10 py-6 text-xs text-paper/55 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {year} Afaq Studio. All rights reserved.</p>
+          <p>
+            © <CopyrightYear initialYear={year} /> Afaq Studio. All rights reserved.
+          </p>
 
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/footer#privacy" className="transition-colors hover:text-paper">
