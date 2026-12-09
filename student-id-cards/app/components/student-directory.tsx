@@ -36,7 +36,6 @@ export default function StudentDirectory() {
   }, []);
 
   const currentYear = now.getFullYear();
-  const currentMonth = now.toLocaleString("en-US", { month: "long" });
 
   // Entrance animation runs once; later filter changes must not re-animate.
   useEffect(() => {
@@ -390,8 +389,7 @@ export default function StudentDirectory() {
               <p className="footer-disclaimer" suppressHydrationWarning>
                 Unofficial demo registry for GIAIC Assignment 04. Card details
                 follow the issued record format; student entries are sample
-                data, not official GIAIC records. Last updated {currentMonth}{" "}
-                {currentYear}.
+                data, not official GIAIC records.
               </p>
             </div>
           </div>
