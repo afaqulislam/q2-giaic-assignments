@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <path d="M200 214c-52 0-94 28-108 72v44h216v-44c-14-44-56-72-108-72Z" fill="#2FA86E" fill-opacity="0.9"/>
+  <circle cx="200" cy="142" r="58" fill="#2FA86E" fill-opacity="0.55"/>
+  <text x="200" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="2">HK</text>
+</svg>

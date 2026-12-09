@@ -46,6 +46,7 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**,
 - Staggered entry animation, hover lift, `prefers-reduced-motion` support,
   semantic landmarks, labelled controls and keyboard focus states.
 - Real-time year and month in the header/footer.
+- Footer social links to LinkedIn, GitHub and X, plus a GIAIC app icon.
 - Typed `Student` model; single source of truth in `lib/students.ts`.
 
 ## Getting started
@@ -69,7 +70,9 @@ app/
   layout.tsx                     Metadata, Open Sans, icons, favicon
   page.tsx                       Server entry + background texture
   globals.css                    GIAIC tokens, card styles, print CSS
-  icon.svg                       App icon
+  icon.png                       GIAIC app icon / favicon
+  apple-icon.png                 Apple touch icon
+  favicon.ico                    Browser favicon
   components/
     student-directory.tsx        Hero, stats, toolbar, grid, footer
     student-card.tsx             Official front/back artwork, flip and actions
@@ -83,7 +86,7 @@ lib/
   toast.ts                       Event-based toast dispatcher
 public/images/
   giaic-logo.png                 Extracted official mark
-  avatars/*.svg                  Themed profile illustrations
+  avatars/*.svg                  Themed profile illustrations + watermark cuts
 app/fonts/
   OpenSans-Variable*.woff2       Local Open Sans (regular + italic)
 ```
@@ -108,7 +111,9 @@ Edit `lib/students.ts`:
 }
 ```
 
-Then add a matching themed SVG at `public/images/avatars/new-student.svg`.
+Then add a matching themed SVG at `public/images/avatars/new-student.svg`
+and its transparent watermark cut at
+`public/images/avatars/new-student-watermark.svg`.
 `Governer House Karachi` is retained verbatim from the supplied source card.
 
 ## Notes

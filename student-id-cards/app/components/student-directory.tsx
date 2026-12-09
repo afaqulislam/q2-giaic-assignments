@@ -9,8 +9,11 @@ import { BrandMark } from "./brand-mark";
 import {
   ArrowUpRightIcon,
   CloseIcon,
+  GitHubIcon,
+  LinkedInIcon,
   PrinterIcon,
   SearchIcon,
+  XIcon,
 } from "./icons";
 
 const sortLabels: Record<SortKey, string> = {
@@ -348,11 +351,48 @@ export default function StudentDirectory() {
                 </p>
               </div>
             </div>
-            <p className="footer-disclaimer" suppressHydrationWarning>
-              Student registry for the GIAIC program. Card details shown here
-              reflect the issued record format. Last updated {currentMonth}{" "}
-              {currentYear}.
-            </p>
+            <div className="footer-side">
+              <div
+                className="footer-social"
+                aria-label="Afaq Ul Islam on the web"
+              >
+                <a
+                  className="social-link"
+                  href="https://www.linkedin.com/in/afaqulislam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile"
+                  title="LinkedIn"
+                >
+                  <LinkedInIcon width={16} height={16} />
+                </a>
+                <a
+                  className="social-link"
+                  href="https://github.com/afaqulislam"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile"
+                  title="GitHub"
+                >
+                  <GitHubIcon width={16} height={16} />
+                </a>
+                <a
+                  className="social-link"
+                  href="https://x.com/afaqulislam707"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X (Twitter) profile"
+                  title="X (Twitter)"
+                >
+                  <XIcon width={16} height={16} />
+                </a>
+              </div>
+              <p className="footer-disclaimer" suppressHydrationWarning>
+                Student registry for the GIAIC program. Card details shown here
+                reflect the issued record format. Last updated {currentMonth}{" "}
+                {currentYear}.
+              </p>
+            </div>
           </div>
         </footer>
 

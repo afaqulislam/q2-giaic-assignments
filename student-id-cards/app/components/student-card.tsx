@@ -34,6 +34,10 @@ function avatarUrl(studentId: string) {
   return `/images/avatars/${studentId}.svg`;
 }
 
+function watermarkUrl(studentId: string) {
+  return `/images/avatars/${studentId}-watermark.svg`;
+}
+
 const FIELD_LINES = [
   { label: "Name", key: "name", baseline: 51.62 },
   { label: "Roll No", key: "rollNumber", baseline: 66.69 },
@@ -187,7 +191,7 @@ export default function StudentCard({
 
               {/* Faint portrait watermark. */}
               <image
-                href={photo}
+                href={watermarkUrl(student.id)}
                 x="72.48"
                 y="1.78"
                 width="166.91"
