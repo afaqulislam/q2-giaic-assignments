@@ -150,7 +150,7 @@ export default function StudentDirectory() {
           <div className="hero-copy">
             <p className="eyebrow-pill">
               <span className="status-dot" aria-hidden />
-              Official student registry
+              Unofficial demo registry
             </p>
 
             <h1 className="hero-title">
@@ -158,9 +158,9 @@ export default function StudentDirectory() {
             </h1>
 
             <p className="hero-lede">
-              Credentials for the Governor Sindh Initiative for Artificial
-              Intelligence, Web 3.0 &amp; Metaverse. Search the registry, flip
-              any card and export print-ready artwork.
+              Student credential cards modeled on the Governor Sindh Initiative
+              for Artificial Intelligence, Web 3.0 &amp; Metaverse. Search the
+              demo registry, flip any card and export print-ready artwork.
             </p>
           </div>
 
@@ -388,8 +388,9 @@ export default function StudentDirectory() {
                 </a>
               </div>
               <p className="footer-disclaimer" suppressHydrationWarning>
-                Student registry for the GIAIC program. Card details shown here
-                reflect the issued record format. Last updated {currentMonth}{" "}
+                Unofficial demo registry for GIAIC Assignment 04. Card details
+                follow the issued record format; student entries are sample
+                data, not official GIAIC records. Last updated {currentMonth}{" "}
                 {currentYear}.
               </p>
             </div>

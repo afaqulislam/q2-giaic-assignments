@@ -20,7 +20,7 @@ const openSans = localFont({
 });
 
 const description =
-  "GIAIC student identity card registry (Assignment 04) — an official Governor Sindh Initiative card design with search, filters, flip, print and PNG export.";
+  "GIAIC student identity card registry (Assignment 04) — a Governor Sindh Initiative-style card design with search, filters, flip, print and PNG export.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://student-id-cards.vercel.app"),

@@ -1,11 +1,11 @@
 # Student Identity Cards — GIAIC Assignment 04
 
-A polished student identity-card registry for the **Governor Sindh Initiative
-for Artificial Intelligence, Web 3.0 & Metaverse (GIAIC)**. The cards follow the
-official GIAIC/Q2 visual language — sky blue `#2EB6E8`, deep blue `#044E83`,
-Open Sans typography, the extracted GIAIC mark, and a two-sided credential
-layout. This repository is **Assignment 04** from the GIAIC program, assigned
-by **Sir Asharib Ali**.
+An unofficial demo student identity-card registry built for the **Governor
+Sindh Initiative for Artificial Intelligence, Web 3.0 & Metaverse (GIAIC)**.
+The cards follow the official GIAIC/Q2 visual language — sky blue `#2EB6E8`,
+deep blue `#044E83`, Open Sans typography, the extracted GIAIC mark, and a
+two-sided credential layout. This repository is **Assignment 04** from the
+GIAIC program, assigned by **Sir Asharib Ali**.
 
 Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**,
 `qrcode.react` and `html-to-image`.
