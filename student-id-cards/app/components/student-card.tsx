@@ -29,13 +29,10 @@ const INK = "#0F172A";
 const DEEP = "#044E83";
 const BADGE = "#7E8C8D";
 const LOGO = "/images/giaic-logo.png";
+const WATERMARK = "/images/card-watermark.png";
 
 function avatarUrl(studentId: string) {
   return `/images/avatars/${studentId}.svg`;
-}
-
-function watermarkUrl(studentId: string) {
-  return `/images/avatars/${studentId}-watermark.svg`;
 }
 
 const FIELD_LINES = [
@@ -189,15 +186,15 @@ export default function StudentCard({
                 Q1
               </text>
 
-              {/* Faint portrait watermark. */}
+              {/* Shared faint portrait watermark. */}
               <image
-                href={watermarkUrl(student.id)}
+                href={WATERMARK}
                 x="72.48"
                 y="1.78"
                 width="166.91"
                 height="166.91"
                 opacity="0.1"
-                preserveAspectRatio="xMidYMid slice"
+                preserveAspectRatio="none"
               />
 
               {/* Blue rules and the thin black card edges. */}

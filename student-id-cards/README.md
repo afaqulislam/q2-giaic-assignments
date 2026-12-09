@@ -15,8 +15,9 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**,
 **Card artwork**
 
 - Front: blue top/bottom rules, fine black side edges, a per-student themed
-  profile illustration, a faint matching portrait watermark, the eight
-  GIAIC credential fields, signature rule and caption, and the grey `Q1` flag.
+  profile illustration, the shared faint portrait watermark from the supplied
+  card, the eight GIAIC credential fields, signature rule and caption, and the
+  grey `Q1` flag.
 - Reverse: blue rules, the oversized `Q1` mark, the six-line Governor Sindh
   initiative block, a roll-number QR, and a faint GIAIC logo watermark.
 - 3D flip between front and back (`Flip` action on every card).
@@ -86,7 +87,8 @@ lib/
   toast.ts                       Event-based toast dispatcher
 public/images/
   giaic-logo.png                 Extracted official mark
-  avatars/*.svg                  Themed profile illustrations + watermark cuts
+  card-watermark.png             Shared faint portrait watermark
+  avatars/*.svg                  Themed profile illustrations
 app/fonts/
   OpenSans-Variable*.woff2       Local Open Sans (regular + italic)
 ```
@@ -111,9 +113,8 @@ Edit `lib/students.ts`:
 }
 ```
 
-Then add a matching themed SVG at `public/images/avatars/new-student.svg`
-and its transparent watermark cut at
-`public/images/avatars/new-student-watermark.svg`.
+Then add a matching themed SVG at `public/images/avatars/new-student.svg`.
+The faint front watermark is shared by every card, so no extra asset is needed.
 `Governer House Karachi` is retained verbatim from the supplied source card.
 
 ## Notes
