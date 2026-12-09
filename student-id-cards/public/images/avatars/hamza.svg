@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F7EE"/>
+      <stop offset="100%" stop-color="#F8FCFF"/>
+    </linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2FA86E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#2FA86E" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g)"/>
+  <circle cx="320" cy="78" r="120" fill="#2FA86E" fill-opacity="0.10"/>
+  <circle cx="70" cy="340" r="110" fill="#0F5132" fill-opacity="0.06"/>
+  <rect x="28" y="28" width="344" height="344" rx="28" fill="none" stroke="#2FA86E" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M200 214c-52 0-94 28-108 72v44h216v-44c-14-44-56-72-108-72Z" fill="url(#a)" stroke="#2FA86E" stroke-opacity="0.28" stroke-width="2"/>
+  <circle cx="200" cy="142" r="58" fill="#FFFFFF" fill-opacity="0.72" stroke="#2FA86E" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="200" cy="142" r="58" fill="url(#a)"/>
+  <text x="200" y="154" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#0F5132" letter-spacing="2">HK</text>
+  <rect x="130" y="302" width="140" height="6" rx="3" fill="#2FA86E" fill-opacity="0.35"/>
+  <rect x="158" y="320" width="84" height="6" rx="3" fill="#2FA86E" fill-opacity="0.20"/>
+</svg>

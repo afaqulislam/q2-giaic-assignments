@@ -1,0 +1,32 @@
+{
+  "name": "student-id-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GIAIC Assignment 04 — student identity card registry with search, filters, QR verification, two-sided PNG export and print-ready cards. Assigned by Sir Asharib Ali.",
+  "author": "Afaq Ul Islam",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13",
+    "next": "^14.2.14",
+    "qrcode.react": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.14",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
