@@ -171,7 +171,7 @@ export default function StudentCard({
                 Authorized Signature
               </text>
 
-              {/* Grey Q1 footer flag. */}
+              {/* Grey Q2 footer flag. */}
               <polygon
                 points="7.52,180.28 73.01,180.28 59.19,191.87 -6.3,191.87 -6.3,186.08"
                 fill={BADGE}
@@ -183,7 +183,7 @@ export default function StudentCard({
                 fontWeight="400"
                 fill="#fff"
               >
-                Q1
+                Q2
               </text>
 
               {/* Shared faint portrait watermark. */}
@@ -254,7 +254,7 @@ export default function StudentCard({
                 title={`${student.name} — ${student.rollNumber}`}
               />
 
-              {/* Oversized Q1 mark. */}
+              {/* Oversized Q2 mark. */}
               <text
                 x="199.92"
                 y="149.51"
@@ -262,7 +262,7 @@ export default function StudentCard({
                 fontWeight="700"
                 fill={SKY}
               >
-                Q1
+                Q2
               </text>
 
               {/* Initiative wordmark. */}

@@ -2,7 +2,7 @@
 
 A polished student identity-card registry for the **Governor Sindh Initiative
 for Artificial Intelligence, Web 3.0 & Metaverse (GIAIC)**. The cards follow the
-official GIAIC/Q1 visual language — sky blue `#2EB6E8`, deep blue `#044E83`,
+official GIAIC/Q2 visual language — sky blue `#2EB6E8`, deep blue `#044E83`,
 Open Sans typography, the extracted GIAIC mark, and a two-sided credential
 layout. This repository is **Assignment 04** from the GIAIC program, assigned
 by **Sir Asharib Ali**.
@@ -17,8 +17,8 @@ Built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**,
 - Front: blue top/bottom rules, fine black side edges, a per-student themed
   profile illustration, the shared faint portrait watermark from the supplied
   card, the eight GIAIC credential fields, signature rule and caption, and the
-  grey `Q1` flag.
-- Reverse: blue rules, the oversized `Q1` mark, the six-line Governor Sindh
+  grey `Q2` flag.
+- Reverse: blue rules, the oversized `Q2` mark, the six-line Governor Sindh
   initiative block, a roll-number QR, and a faint GIAIC logo watermark.
 - 3D flip between front and back (`Flip` action on every card).
 - Minimal SVG artwork with locally themed avatars — no remote image

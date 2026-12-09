@@ -128,8 +128,8 @@ export default function StudentDirectory() {
             <span className="header-initiative">
               Governor Sindh · Kamran Khan Tessori&apos;s Initiative
             </span>
-            <span className="q1-chip" aria-hidden>
-              Q1
+            <span className="q2-chip" aria-hidden>
+              Q2
             </span>
             <span className="header-year" suppressHydrationWarning>
               {currentYear}
@@ -347,7 +347,7 @@ export default function StudentDirectory() {
                   <span className="font-semibold text-[var(--ink)]">
                     Afaq Ul Islam
                   </span>{" "}
-                  · GIAIC · Next.js Assignment 04 · Q1 {currentYear}
+                  · GIAIC · Next.js Assignment 04 · Q2 {currentYear}
                 </p>
               </div>
             </div>

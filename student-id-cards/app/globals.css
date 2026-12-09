@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ================================================================== *
- *  Design tokens — the GIAIC / Q1 card palette
+ *  Design tokens — the GIAIC / Q2 card palette
  * ================================================================== */
 :root {
   --paper: #edf6fb;
@@ -167,7 +167,7 @@ main {
   color: var(--muted);
 }
 
-.q1-chip {
+.q2-chip {
   display: grid;
   place-items: center;
   height: 24px;
